@@ -1,0 +1,244 @@
+{
+  "timestamp": "2026-01-09T16:05:58.846803",
+  "total_tests": 8,
+  "passed": 7,
+  "failed": 1,
+  "success_rate": 87.5,
+  "results": [
+    {
+      "test_id": "TEST 1",
+      "test_name": "Work From Home Scam - Data Entry",
+      "passed": true,
+      "details": [
+        "\u26a0\ufe0f  Expected flag not detected: 'pay \u20b9999'"
+      ],
+      "actual_result": {
+        "breakdown": {
+          "language": 40,
+          "risk": 100,
+          "source": 50
+        },
+        "explanation": "\ud83d\udea8 SCAM DETECTED: This appears to be a Work From Home Scam, Payment Scam. Detected 5 high-risk patterns: data entry, data entry executive, pay \u20b9, earn \u20b9, no experience... Strong indicators of fraudulent activity.",
+        "flags": [
+          "data entry",
+          "data entry executive",
+          "pay \u20b9",
+          "earn \u20b9",
+          "no experience"
+        ],
+        "risk_level": "CRITICAL",
+        "score": 0,
+        "source_type": "Unknown",
+        "verdict": "Unsafe",
+        "warnings": [
+          "\ud83d\udea8 FAKE JOB ALERT: 'data entry executive' matches known scam job titles",
+          "\u26d4 PAYMENT SCAM ALERT: Legitimate employers NEVER ask for upfront payments, fees, or deposits!",
+          "\ud83d\udea8 DO NOT PAY - This is 100% a scam. Report to cybercrime.gov.in",
+          "DANGER: Multiple fraud indicators - very high probability of scam",
+          "\ud83d\uded1 DANGER: Strong indicators of fraud/malicious content - avoid interaction"
+        ]
+      }
+    },
+    {
+      "test_id": "TEST 2",
+      "test_name": "Fake MNC Impersonation",
+      "passed": true,
+      "details": [
+        "\u26a0\ufe0f  Expected flag not detected: 'hr interview on whatsapp'"
+      ],
+      "actual_result": {
+        "breakdown": {
+          "language": 20,
+          "risk": 100,
+          "source": 50
+        },
+        "explanation": "\ud83d\udea8 SCAM DETECTED: This appears to be a Fake MNC Impersonation, Payment Scam. Detected 7 high-risk patterns: fee \u20b9, cloud support engineer, urgent joining, whatsapp, offer letter fee... Strong indicators of fraudulent activity.",
+        "flags": [
+          "fee \u20b9",
+          "cloud support engineer",
+          "urgent joining",
+          "whatsapp",
+          "offer letter fee",
+          "urgent",
+          "selected without interview"
+        ],
+        "risk_level": "CRITICAL",
+        "score": 0,
+        "source_type": "Unknown",
+        "verdict": "Unsafe",
+        "warnings": [
+          "\ud83d\udea8 FAKE JOB ALERT: 'cloud support engineer' matches known scam job titles",
+          "\u26a0\ufe0f MNC SCAM: Real companies NEVER charge for offer letters or interviews",
+          "\u26d4 PAYMENT SCAM ALERT: Legitimate employers NEVER ask for upfront payments, fees, or deposits!",
+          "\ud83d\udea8 DO NOT PAY - This is 100% a scam. Report to cybercrime.gov.in",
+          "DANGER: Multiple fraud indicators - very high probability of scam",
+          "\ud83d\uded1 DANGER: Strong indicators of fraud/malicious content - avoid interaction"
+        ]
+      }
+    },
+    {
+      "test_id": "TEST 3",
+      "test_name": "Internship / Student Scam",
+      "passed": true,
+      "details": [],
+      "actual_result": {
+        "breakdown": {
+          "language": 40,
+          "risk": 100,
+          "source": 50
+        },
+        "explanation": "\ud83d\udea8 SCAM DETECTED: This appears to be a Internship Scam, Payment Scam. Detected 5 high-risk patterns: fee \u20b9, limited seats, register today, security fee, summer intern... Strong indicators of fraudulent activity.",
+        "flags": [
+          "fee \u20b9",
+          "limited seats",
+          "register today",
+          "security fee",
+          "summer intern"
+        ],
+        "risk_level": "CRITICAL",
+        "score": 0,
+        "source_type": "Unknown",
+        "verdict": "Unsafe",
+        "warnings": [
+          "\ud83d\udea8 FAKE JOB ALERT: 'summer intern' matches known scam job titles",
+          "\ud83c\udf93 STUDENT SCAM: Legitimate internships NEVER require security fees or training charges",
+          "\u26d4 PAYMENT SCAM ALERT: Legitimate employers NEVER ask for upfront payments, fees, or deposits!",
+          "\ud83d\udea8 DO NOT PAY - This is 100% a scam. Report to cybercrime.gov.in",
+          "DANGER: Multiple fraud indicators - very high probability of scam",
+          "\ud83d\uded1 DANGER: Strong indicators of fraud/malicious content - avoid interaction"
+        ]
+      }
+    },
+    {
+      "test_id": "TEST 4",
+      "test_name": "Crypto / Investment Scam",
+      "passed": true,
+      "details": [],
+      "actual_result": {
+        "breakdown": {
+          "language": 20,
+          "risk": 100,
+          "source": 50
+        },
+        "explanation": "\ud83d\udea8 SCAM DETECTED: This appears to be a Crypto/Investment Scam. Detected 7 high-risk patterns: crypto trading assistant, trading assistant, trading signals, profit, wallet access... Strong indicators of fraudulent activity.",
+        "flags": [
+          "crypto trading assistant",
+          "trading assistant",
+          "trading signals",
+          "profit",
+          "wallet access",
+          "crypto",
+          "deposit mandatory"
+        ],
+        "risk_level": "CRITICAL",
+        "score": 0,
+        "source_type": "Unknown",
+        "verdict": "Unsafe",
+        "warnings": [
+          "\ud83d\udea8 FAKE JOB ALERT: 'crypto trading assistant' matches known scam job titles",
+          "\ud83d\udcb0 INVESTMENT FRAUD: Job offers requiring wallet access or deposits are SCAMS",
+          "DANGER: Multiple fraud indicators - very high probability of scam",
+          "\ud83d\uded1 DANGER: Strong indicators of fraud/malicious content - avoid interaction"
+        ]
+      }
+    },
+    {
+      "test_id": "TEST 5",
+      "test_name": "Task-Based / Delivery Scam",
+      "passed": false,
+      "details": [
+        "\u26a0\ufe0f  Score out of range: 0 (expected 20-50)"
+      ],
+      "actual_result": {
+        "breakdown": {
+          "language": 28,
+          "risk": 100,
+          "source": 50
+        },
+        "explanation": "\ud83d\udea8 SCAM DETECTED: This appears to be a Task-Based Scam. Detected 6 high-risk patterns: rate apps, app rating, earn per task, withdraw anytime, rating agent... Strong indicators of fraudulent activity.",
+        "flags": [
+          "rate apps",
+          "app rating",
+          "earn per task",
+          "withdraw anytime",
+          "rating agent",
+          "app rating agent"
+        ],
+        "risk_level": "CRITICAL",
+        "score": 0,
+        "source_type": "Unknown",
+        "verdict": "Unsafe",
+        "warnings": [
+          "\ud83d\udea8 FAKE JOB ALERT: 'app rating agent' matches known scam job titles",
+          "DANGER: Multiple fraud indicators - very high probability of scam",
+          "\ud83d\uded1 DANGER: Strong indicators of fraud/malicious content - avoid interaction"
+        ]
+      }
+    },
+    {
+      "test_id": "TEST 6",
+      "test_name": "Moderate Risk - Suspicious URL with HTTPS",
+      "passed": true,
+      "details": [],
+      "actual_result": {
+        "breakdown": {
+          "language": 100,
+          "risk": 0,
+          "source": 35
+        },
+        "explanation": "\u26a0\ufe0f Suspicious indicators detected: Suspicious domain extension (.online).",
+        "flags": [
+          "dangerous_tld.online"
+        ],
+        "risk_level": "MODERATE-HIGH",
+        "score": 40,
+        "source_type": "Potentially Dangerous",
+        "verdict": "Moderate Risk",
+        "warnings": [
+          "Exercise extreme caution - verify legitimacy independently",
+          "\u26a0\ufe0f WARNING: Significant risk indicators present - careful verification required"
+        ]
+      }
+    },
+    {
+      "test_id": "TEST 7",
+      "test_name": "Safe - Legitimate URL",
+      "passed": true,
+      "details": [],
+      "actual_result": {
+        "breakdown": {
+          "language": 100,
+          "risk": 0,
+          "source": 100
+        },
+        "explanation": "\u2705 This URL belongs to a verified trusted organization.",
+        "flags": [],
+        "risk_level": "LOW",
+        "score": 100,
+        "source_type": "Verified Trusted",
+        "verdict": "Safe",
+        "warnings": []
+      }
+    },
+    {
+      "test_id": "TEST 8",
+      "test_name": "Safe - Legitimate Job Posting",
+      "passed": true,
+      "details": [],
+      "actual_result": {
+        "breakdown": {
+          "language": 100,
+          "risk": 0,
+          "source": 50
+        },
+        "explanation": "\u2705 No specific threat keywords detected. Content appears legitimate. ",
+        "flags": [],
+        "risk_level": "LOW",
+        "score": 100,
+        "source_type": "Unknown",
+        "verdict": "Safe",
+        "warnings": []
+      }
+    }
+  ]
+}
